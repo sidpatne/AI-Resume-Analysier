@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Evaluation Platform Blueprint",
+  "description": "An enterprise-grade implementation blueprint and system architecture for an AI-powered Resume Evaluation Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
